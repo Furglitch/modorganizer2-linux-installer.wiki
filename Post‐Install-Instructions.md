@@ -42,6 +42,20 @@ Example:
 Usually, `gamemoderun` to a proton game's Launch Options within Steam can give a significant improvement in performance. </br>
 However, it appears that having this option in a game that's been modified by this script will prevent MO2 from launching, rendering the game unplayable.
 
+## Nexus Links Not Handled Properly
+If you notice that Nexus links aren't opening Mod Organizer 2 as expected, it's possible that the handler for "nxm" 
+links didn't install correctly. Re-run the installer and watch for an error like: 
+`/usr/bin/xdg-mime: line 885: qtpaths: command not found`.
+
+Fixing this is as simple as linking the executable to its actual location (make sure the target [left] is actually 
+present first):
+```bash
+sudo ln -s /usr/bin/qtpaths6 /usr/bin/qtpaths
+```
+
+This issue has been encountered on Fedora 41+ and Manjaro, but it probably affects any distribution using KDE 6.
+
+Solution found by [witt](https://segmentfault.com/a/1190000045432085).
 
 ## Alternative Proton Versions
 
