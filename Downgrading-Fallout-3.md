@@ -1,5 +1,3 @@
-# Downgrading Fallout 3
-
 Fallout 3 released an anniversary update in 2024, but the majority of the modding community have decided to stick with the 2021 version.
 As such, this script will set up MO2 for the pre-anniversary version of Fallout 3 and GOTY. The script will fail if you are on the Anniversary update.
 
