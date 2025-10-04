@@ -1,5 +1,3 @@
-# Custom Games
-
 Games that aren't officially supported by this project may be installed using a custom game information script.
 
 _Note that no support will be offered for these games outside of issues with the installer itself. We will not provide support for the games or MO2 themselves._
