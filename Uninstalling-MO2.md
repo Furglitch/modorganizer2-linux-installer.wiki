@@ -10,7 +10,7 @@ Removal of a Mod Organizer 2 instance is a simple process.
    - Delete the folder.
    - Restore the archived folder from when you installed (`{AppID}.{DateTime}`)
 6. Remove the `$HOME/.local/share/modorganizer2` folder
-7. Remove `modorganizer2-nxm-handler.desktop` from `$HOME/.local/share/applications`
+7. Remove `modorganizer2-nxm-handler.desktop` from `$HOME/.local/share/applications` **(Skip this step if you have other MO2 instances you wish to keep)**
 8. (Optional) Validate the game through Steam to ensure no other files are missing/overridden
 
 ### Methods to find the App ID of your game:
