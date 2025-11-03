@@ -1,5 +1,10 @@
 Additional steps you may want to take after installing Mod Organizer 2.
 
+## Flatpak issues
+If you have installed Steam via flatpak, you may need to take extra steps 
+This can be done with `flatpak override --user --filesystem=/path/to/modorganizer com.valvesoftware.Steam` 
+
+
 ## Launch Options
 Remember, when adding anything to your Launch Options, include the `%command%` argument. If it's part of the game (i.e. `--skip-launcher`) then it goes after, otherwise it goes before. Other than that, ordering doesn't really matter. For example:
 ```bash
