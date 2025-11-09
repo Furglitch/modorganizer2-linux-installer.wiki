@@ -3,7 +3,9 @@ Additional steps you may want to take after installing Mod Organizer 2.
 ## Flatpak permissions
 If you have installed Steam via flatpak, you may need to take extra steps to permit Steam to access the MO2 installation.
 
-This can be done with `flatpak override --user --filesystem=home com.valvesoftware.Steam` (if you install elsewhere, change `home` to the `/path/to/modorganizer`) or through flatpak management tools such as Flatseal. As every instance is different, a full tutorial will not be provided.
+This can be done with `flatpak override --user --filesystem=home com.valvesoftware.Steam` (if you install elsewhere, change `home` to the `/path/to/modorganizer`) or through flatpak management tools such as Flatseal.
+
+This process should be automated via the script, but in the event you are still running into problems, please try the above and open an issue.
 
 ## Launch Options
 Remember, when adding anything to your Launch Options, include the `%command%` argument. If it's part of the game (i.e. `--skip-launcher`) then it goes after, otherwise it goes before. Other than that, ordering doesn't really matter. For example:
